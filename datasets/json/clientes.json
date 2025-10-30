@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1001,
+        "nome": "Antonio Alexandre",
+        "telefone": "859950123"
+    },
+    {
+        "id": 1002,
+        "nome": "Oberti Junior",
+        "telefone": "889950124"
+    },
+    {
+        "id": 1003,
+        "nome": "Rafael Severino",
+        "telefone": "849960123"
+    }
+]
